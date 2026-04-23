@@ -1,0 +1,22 @@
+header{
+    align-items: baseline;
+}
+
+.move {
+    align-items: baseline;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    align-content: flex-start;
+}
+
+.conteiner{
+    width: 100%;
+    height: 100%;
+    background-color: #e9debc;
+    display: flex;
+    flex-direction:row;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    align-content:stretch;
+}

@@ -17,13 +17,13 @@ body {
     height: 100%;
     background-color: #e9debc;
     display: flex;
-    flex-direction:column;
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-direction:row;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
     align-content:center;
 }
 
-.item {
+.move{
     width: 100px;
     height: 75px;
     background-color: #556b2f;
